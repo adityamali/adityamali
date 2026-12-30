@@ -12,9 +12,11 @@ How do you get useful search suggestions on a CPU, even when someone mistypes a 
 
 [Try the offline search demo](https://github.com/adityamali/OpenDistil/blob/main/docs/SEARCH.md) · [Read the training recipe](https://github.com/adityamali/OpenDistil/blob/main/recipes/search_kd.toml)
 
-### CodeMap · Developer tools
+### [CodeMap](https://github.com/adityamali/CodeMap) · Developer tools
 
 **What else depends on this?** I built CodeMap to answer that question before changing unfamiliar code. You can trace imports visually in VS Code or the web app. An MCP server gives coding agents the same project context, with source references and a configurable token budget.
+
+[Explore the architecture](https://github.com/adityamali/CodeMap/blob/main/docs/architecture.md) · [See how context retrieval works](https://github.com/adityamali/CodeMap/blob/main/docs/agent-context.md) · [GPL 3.0](https://github.com/adityamali/CodeMap/blob/main/LICENSE)
 
 ### [Super Aerostructural Optimizer](https://github.com/Team-Allen/Super-Aerostructural-Optimizer) · Team Allen
 
