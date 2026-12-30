@@ -8,7 +8,7 @@ At RSelf, I’m working on a question that matters to anyone who’s ever made a
 
 We’re building personal AI twins that can explore that question on your behalf. I lead product, engineering and research, from how we find potential connections to what an AI can remember and share about you. You can verify what your twin remembers, retract it, and decide which actions to approve.
 
-[Website](https://adityamali.com) · [LinkedIn](https://www.linkedin.com/in/adityamali2003/) · [Email](mailto:adityamali2003@gmail.com)
+[Website](https://adityamali.com) · [LinkedIn](https://www.linkedin.com/in/adityamali2003/) · [Email](mailto:hello@adityamali.com)
 
 ## What I’m building in the open
 
