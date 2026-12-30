@@ -1,57 +1,27 @@
-# Hi there this is Aditya Mali 👋
+# Aditya Mali
 
-<!--
-**adityamali/adityamali** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build developer tools and machine learning systems that run locally. I like working close to the details, whether that means tracing how Git stores a directory or figuring out how small a search model can get and still return useful results.
 
-Here are some ideas to get you started:
+[LinkedIn](https://www.linkedin.com/in/adityamali2003/) · [Email](mailto:adityamali2003@gmail.com)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-## Connect with me at
-<p align="left">
-	<a href="https://www.linkedin.com/in/adityamali2003/">
-		<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-	</a>
-        <a href="mailto:adityamali2003@gmail.com">
-		<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-	</a>
-</p>
+## [OpenDistil](https://github.com/adityamali/OpenDistil) · Local model distillation
 
-## Technical Skills and Knowledge
+What should a search box suggest when someone types `lnod` instead of `lond`?
 
-### 🔤 Languages
+In OpenDistil’s offline search demo, a model ranks place names using signals like swapped letters and overlapping character pairs. The [training recipe](https://github.com/adityamali/OpenDistil/blob/main/recipes/search_kd.toml) trains a larger model, teaches a smaller one to reproduce its rankings, and exports the smaller model to ONNX for CPU inference.
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
-![Python](https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=306998)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+[Run the place-name demo](https://github.com/adityamali/OpenDistil/blob/main/docs/SEARCH.md) · [Explore the Python SDK and CLI](https://github.com/adityamali/OpenDistil#readme)
 
-### 🍽️ Libraries & Framework
+## Developer tools
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white)
-![Nodejs](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![NPM](https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white)
+| Project | How it works |
+| --- | --- |
+| **[GitLine](https://github.com/adityamali/GitLine)** · Rust | A terminal interface for Git and GitHub. A [Tokio worker](https://github.com/adityamali/GitLine/blob/main/src/jobs/mod.rs) takes jobs from a bounded queue and broadcasts results back to the interface. |
+| **[GitPy](https://github.com/adityamali/GitPy)** · Python | I built a small version control system to understand Git internals. Its [tree writer](https://github.com/adityamali/GitPy/blob/main/modules/base.py#L14-L30) walks directories recursively and stores files as blobs and directories as trees. |
 
-### 🛠️ Tools & Platform
+## Open source
 
-![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-100000?style=for-the-badge&logo=github&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![VS Code](https://img.shields.io/badge/Visual_Studio_Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white)
-![VS](https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge&logo=visual%20studio&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?&style=for-the-badge&logo=Canva&logoColor=white)
+- **Penguin Mail** · I [set up the Rust library](https://github.com/Penguin-Mail/mail-core/pull/1) and [added an SMTP experiment](https://github.com/Penguin-Mail/mail-core/pull/2). Both pull requests merged.
+- **JupyterLab** · I [proposed a fallback](https://github.com/jupyterlab/jupyterlab/pull/16770) for editors where the language supports line comments only. The proposal closed without merging.
 
-
-
+If you try OpenDistil and a search result looks wrong, [open an issue](https://github.com/adityamali/OpenDistil/issues) with the query, the result you expected, and what came back.
