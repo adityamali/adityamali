@@ -1,17 +1,23 @@
 # Aditya Mali
 
-I’m a software engineer at Netgarage Technologies. I’m drawn to problems that make me learn how another field works.
+**Founder & CTO at [RSelf TechLabs](https://rself.tech) · Founder & CEO at NetGarage**
 
-One of my favorite examples comes from working with [Team Allen](https://github.com/Team-Allen/Super-Aerostructural-Optimizer) on aircraft wing design. An optimizer can do exactly what you ask and still give you a poor design. We had to revisit what we were asking it to optimize. I ask a similar question when I choose a software metric. **If this number improves, what gets better for the person using it?**
+I start companies and write the software behind them. At NetGarage, I’ve worked on more than 30 client projects, across healthcare, hospitality, manufacturing, electric vehicles, and logistics. I lead the first conversations with clients, scope the work, and stay hands-on with the architecture and code.
 
-## How I work
+At RSelf, I’m working on a question that matters to anyone who’s ever made an introduction. **How do you know whether two people would both benefit from meeting?**
 
-I start with a specific frustration. When I’m changing code I haven’t worked on before, I want to know what else depends on it. I built [CodeMap](https://github.com/adityamali/CodeMap) so I could trace those connections back to the source and check them for myself.
+We’re building personal AI twins that can explore that question on your behalf. I lead product and engineering, from how we find potential connections to what an AI can remember and share about you. You can verify what your twin remembers, retract it, and decide which actions to approve.
 
-I also like working within tight constraints. With [OpenDistil](https://github.com/adityamali/OpenDistil), one question was how much smaller a search model could get while still giving someone useful suggestions on a laptop, offline, with a typo in the query. You can [try that experiment](https://github.com/adityamali/OpenDistil/blob/main/docs/SEARCH.md) yourself.
+[Website](https://adityamali.com) · [LinkedIn](https://www.linkedin.com/in/adityamali2003/) · [Email](mailto:adityamali2003@gmail.com)
 
-## Working together
+## How I approach problems
 
-What I enjoy about open source is that someone can take an idea, try it under conditions I missed, and show me where it breaks. If you’ve found a case like that, I’d love to see the smallest example that reproduces it.
+A problem I ran into while inspecting cars came down to lighting. I was training a model to spot defects on vehicles, and reflections on the paint kept throwing it off. The pattern of shadows under trees inspired me to design a custom lighting setup for photographing the vehicles.
 
-[Email me](mailto:adityamali2003@gmail.com) · [LinkedIn](https://www.linkedin.com/in/adityamali2003/)
+I’ve also worked on computer vision for fiber-optic cable production at BLP Industry.AI and on financial risk systems at Synechron. In college, I led a 46-person entrepreneurship team and raised over ₹32 lakh in cash sponsorships.
+
+## What I’m building in the open
+
+- **[OpenDistil](https://github.com/adityamali/OpenDistil)** grew out of my interest in running smaller models locally. You can [try an offline search experiment](https://github.com/adityamali/OpenDistil/blob/main/docs/SEARCH.md) with a catalog of place names and a mistyped query.
+- **[CodeMap](https://github.com/adityamali/CodeMap)** is my way of getting oriented in an unfamiliar codebase. I can trace dependencies visually and give a coding agent [the source behind an answer](https://github.com/adityamali/CodeMap/blob/main/docs/agent-context.md).
+- **[Super Aerostructural Optimizer](https://github.com/Team-Allen/Super-Aerostructural-Optimizer)** is a collaboration with Team Allen on aircraft wing design. Our [design report](https://github.com/Team-Allen/Super-Aerostructural-Optimizer#8-the-final-optimized-wing-design) shows how the team balanced aerodynamic performance against structural constraints.
